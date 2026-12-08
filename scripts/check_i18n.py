@@ -14,7 +14,7 @@ CYR_WORD = re.compile(r"[А-Яа-яЁё]+")
 
 required_ui = {
     "title","metaDescription","version","hero","language","loading",
-    "guidesTitle","guidesText","hooksGuide",
+    "guidesTitle","guidesText","hooksGuide","skillsGuide","workflowGuide","contextGuide",
     "navigatorTitle","navigatorText","profession","task","allProfessions","allTasks",
     "clear","recipesTitle","recipesText","tabCatalog","tabPaid","tabRepos","tabRadar",
     "catalogPlaceholder","paidPlaceholder","repoPlaceholder","requirements","runtime",

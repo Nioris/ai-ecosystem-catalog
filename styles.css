@@ -35,5 +35,8 @@ html[lang="zh-CN"] .card{line-height:1.6}
 .guidesHub{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 24px;padding-top:16px;padding-bottom:16px}
 .guidesHub h2{margin-bottom:3px;font-size:17px}
 .guidesHub p{margin:0}
+.guideLinks{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0;margin:0;min-width:0}
+.guideLinks li{min-width:0;max-width:100%}
+.guideLinks .guideLink{max-width:100%}
 .guidesHub .guideLink{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-weight:700}
 .guidesHub .guideLink:hover,.guidesHub .guideLink:focus-visible{border-color:var(--accent)}
