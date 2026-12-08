@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" id="metaDescription" content="AI Ecosystem Catalog">
 <title>AI Ecosystem Catalog v15</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=15-guides">
 </head>
 <body>
 <div class="wrap">
@@ -26,6 +26,16 @@
   </div>
   <div class="pills" id="summary"><span class="pill" id="loadingText">Загрузка данных…</span></div>
 </header>
+
+<section id="guides" class="hub guidesHub" aria-labelledby="guidesTitle">
+  <div>
+    <h2 id="guidesTitle">Гайды</h2>
+    <p id="guidesText" class="muted">Настройка хуков, проверка переводов и обновление документации.</p>
+  </div>
+  <a id="hooksGuide" class="btn guideLink" href="https://github.com/Nioris/ai-ecosystem-catalog/blob/main/HOOKS.md" hreflang="ru" target="_blank" rel="noopener">
+    <span id="hooksGuideLabel">Хуки для Codex и Claude</span><span aria-hidden="true">↗</span>
+  </a>
+</section>
 
 <section class="hub navigator">
   <div class="navbox">
@@ -117,12 +127,12 @@
 </footer>
 </div>
 
-<script src="app.js?v=15"></script>
+<script src="app.js?v=15-guides"></script>
 <script src="i18n-runtime.js"></script>
 <script src="filter-v12.2.js"></script>
 <script src="v13-update.js?v=15"></script>
 <script src="v14-update.js?v=15"></script>
 <script src="v14.1-update.js?v=15"></script>
-<script src="v15-update.js"></script>
+<script src="v15-update.js?v=15-guides"></script>
 </body>
 </html>

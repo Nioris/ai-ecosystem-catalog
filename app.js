@@ -16,7 +16,7 @@ function detectLanguage(){
  if(b.startsWith("zh"))return"zh";if(b.startsWith("en"))return"en";return"ru";
 }
 async function loadLocale(code){
- if(!LOCALES[code])LOCALES[code]=await json(`locales/${code}.json`);
+ if(!LOCALES[code])LOCALES[code]=await json(`locales/${code}.json?v=15-guides`);
  return LOCALES[code];
 }
 function t(key){return L?.ui?.[key]??key}
@@ -39,6 +39,9 @@ function setStaticText(){
  $("#heroText").textContent=t("hero");
  $("#languageLabel").textContent=t("language");
  $("#loadingText") && ($("#loadingText").textContent=t("loading"));
+ for(const [id,key] of [["guidesTitle","guidesTitle"],["guidesText","guidesText"],["hooksGuideLabel","hooksGuide"]]){
+  const node=document.getElementById(id);if(node)node.textContent=L.ui?.[key]??node.textContent;
+ }
  $("#navigatorTitle").textContent=t("navigatorTitle");
  $("#navigatorText").textContent=t("navigatorText");
  $("#professionLabel").textContent=t("profession");

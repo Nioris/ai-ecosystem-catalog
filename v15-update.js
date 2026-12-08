@@ -39,7 +39,7 @@
       strip.className = "hub releaseHub";
       strip.id = "v15Highlights";
       strip.setAttribute("aria-labelledby", "v15Heading");
-      $(".navigator").before(strip);
+      ($("#guides") || $(".navigator")).before(strip);
     }
     const l = locale();
     strip.innerHTML = '<h2 id="v15Heading">' + esc(l.title) + '</h2><p class="muted">' +
