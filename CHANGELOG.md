@@ -1,5 +1,12 @@
 # Changelog
 
+## v15 — 2026-12-08
+
+- Added 17 model cards, including GPT-6.2 Astra and Sol, Claude Fable 5.2, Gemini 4, Gemini Omni 1.2 Flash, Qwen 4, MiniMax M4, GLM-5.4, Kimi K3.1 Pro, DeepSeek-V4.1-Flash-1017, Amazon Ergo-1.0, and FLUX 3 Image 1.
+- Updated seven existing cards, including the Gemini Omni 1.1 migration and the current Unity CLI and Assistant package versions.
+- Added a localized release strip that opens the corresponding card in the catalog.
+- Apply release overlays in order without polling or rerendering over a newer version.
+
 ## v14.1 — 2026-09-11
 
 ### Uncensored / Reduced safeguards

@@ -117,6 +117,40 @@ try:
 except Exception as e:
     errors.append(f"catalog i18n inspection failed: {e}")
 
+# Validate December catalog data against the merged historical sources.
+try:
+    from urllib.parse import urlparse
+
+    release = json.loads((ROOT / "data/v15-extra.json").read_text(encoding="utf-8"))
+    sep = json.loads(gzip.decompress(base64.b64decode((ROOT / "data/v13-extra.b64").read_text())))
+    v14 = json.loads((ROOT / "data/v14-extra.json").read_text(encoding="utf-8"))
+    known = {x["name"] for x in base["models"] + tools + sep["newModels"] + v14["newModels"] + v14["newTools"]}
+    new_names = [x["name"] for x in release["models"]]
+    if not new_names or len(new_names) != len(set(new_names)) or set(new_names) & known:
+        errors.append("v15: empty or duplicate new model names")
+    if set(release["highlights"]) - (known | set(new_names)):
+        errors.append("v15: unknown featured item")
+    for item in release["models"]:
+        source = urlparse(item["source"])
+        if source.scheme != "https" or not source.hostname:
+            errors.append(f"v15: invalid source for {item['name']}")
+        for lang in ("ru", "en", "zh"):
+            fields = item["i18n"][lang]
+            if not all(isinstance(fields.get(k), str) and fields[k].strip() for k in ("desc", "requirements")):
+                errors.append(f"v15: {item['name']} has incomplete {lang} text")
+            if lang != "ru" and any(CYR.search(value) for value in fields.values()):
+                errors.append(f"v15: Cyrillic text in {lang} for {item['name']}")
+    for change in release["updates"]:
+        if change["name"] not in known:
+            errors.append(f"v15: unknown update target {change['name']}")
+        field_names = set(change["i18n"]["ru"])
+        for lang in ("en", "zh"):
+            fields = change["i18n"][lang]
+            if set(fields) != field_names or not all(isinstance(v, str) and v.strip() for v in fields.values()):
+                errors.append(f"v15: incomplete {lang} update for {change['name']}")
+except Exception as e:
+    errors.append(f"v15 inspection failed: {e}")
+
 for w in warnings:
     print("WARNING:",w)
 if errors:

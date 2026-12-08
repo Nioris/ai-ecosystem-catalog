@@ -10,6 +10,8 @@ on:
       - "v13-update.js"
       - "v14-update.js"
       - "v14.1-update.js"
+      - "v15-update.js"
+      - "data/v15-extra.json"
       - "data/v13-extra.json"
       - "data/v13-extra.b64"
       - "data/v14-extra.json"
@@ -26,6 +28,8 @@ on:
       - "v13-update.js"
       - "v14-update.js"
       - "v14.1-update.js"
+      - "v15-update.js"
+      - "data/v15-extra.json"
       - "data/v13-extra.json"
       - "data/v13-extra.b64"
       - "data/v14-extra.json"
@@ -52,6 +56,7 @@ jobs:
           node --check v13-update.js
           node --check v14-update.js
           node --check v14.1-update.js
+          node --check v15-update.js
       - name: Check release data
         run: |
           python - <<'PY'

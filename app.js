@@ -236,4 +236,5 @@ $$(".tab").forEach(b=>b.onclick=()=>activateTab(b.dataset.section));
 $$(".langBtn").forEach(b=>b.onclick=()=>setLanguage(b.dataset.lang));
 ["catalogQ","paidQ","repoQ"].forEach(id=>$("#"+id).addEventListener("input",renderAll));
 ["catalogSort","paidSort","repoSort"].forEach(id=>$("#"+id).addEventListener("change",renderAll));
-load().catch(e=>{document.body.innerHTML=`<pre style="padding:20px">${esc(t("loadError"))} ${esc(e.message)}</pre>`});
+const catalogReady = load();
+catalogReady.catch(e=>{document.body.innerHTML=`<pre style="padding:20px">${esc(t("loadError"))} ${esc(e.message)}</pre>`});

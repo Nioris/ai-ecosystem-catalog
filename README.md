@@ -4,6 +4,10 @@ Public, curated navigator of AI models, agents, runtimes, creative tools, game-d
 
 **Live site:** https://nioris.github.io/ai-ecosystem-catalog/
 
+## v15 — 8 December 2026
+
+The December refresh adds 17 verified model cards and updates seven existing entries. The release strip opens each card in the catalog. New and updated entries include Russian, English and Simplified Chinese descriptions or notes, with source links on the cards.
+
 ## v14.1 — 11 September 2026
 
 The catalog now includes a dedicated **Uncensored / Reduced safeguards** section for community-modified local models. These models are separated from ordinary official checkpoints so their lineage and changed safety behavior are visible instead of being hidden behind a generic model card.
@@ -92,6 +96,7 @@ The site loads `data/repo-health.json` when available and falls back to curated 
 ├── v13-update.js
 ├── v14-update.js
 ├── v14.1-update.js
+├── v15-update.js
 ├── styles.css
 ├── README.md
 ├── CHANGELOG.md
@@ -120,6 +125,7 @@ The site loads `data/repo-health.json` when available and falls back to curated 
     ├── v13-extra.b64
     ├── v14-extra.json
     ├── v14.1-uncensored.json
+    ├── v15-extra.json
     ├── repo-sources.json
     └── repo-health.json
 ```

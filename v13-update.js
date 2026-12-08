@@ -1,7 +1,7 @@
 /* v13 release-data patch: Sep 6, 2026
  * Loads new model cards and updates stale entries without rebuilding the compressed base catalog.
  */
-(()=>{
+const release13Ready = (()=>{
   const baseT13=t, baseTx13=tx, baseContent13=content;
   const VERSION={
     ru:"v13 · 6 сентября 2026.",
@@ -35,15 +35,6 @@
     return baseContent13(x,field);
   };
 
-  function waitForData(){
-    return new Promise(resolve=>{
-      const check=()=>{
-        if(DATA?.taxonomy && Array.isArray(DATA.models) && DATA.models.length)resolve();
-        else setTimeout(check,30);
-      };
-      check();
-    });
-  }
   function ensureHighlightStyles(){
     if(document.getElementById("v13Styles"))return;
     const s=document.createElement("style");
@@ -91,7 +82,8 @@
   }
 
   async function applyV13(){
-    await waitForData();
+    await catalogReady;
+    if (!DATA.taxonomy) return;
     const data=await loadV13Data();
     const allNames=new Set([...DATA.models,...DATA.tools].map(x=>x.name));
     for(const m of data.newModels||[]){
@@ -111,12 +103,12 @@
   const baseSetLanguage13=setLanguage;
   setLanguage=async function(code,opts={}){
     await baseSetLanguage13(code,opts);
-    const data=await loadV13Data();
+    const data=await loadV13Data().catch(()=>null); if(!data)return;
     if(data)renderHighlights(data);
     const versionEl=document.getElementById("versionText");
     if(versionEl)versionEl.textContent=VERSION[LANG]||VERSION.ru;
     document.title="AI Ecosystem Catalog v13";
   };
 
-  applyV13().catch(err=>console.error("v13 update failed",err));
+  return applyV13().catch(err=>console.error("v13 update failed",err));
 })();

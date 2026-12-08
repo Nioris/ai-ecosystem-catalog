@@ -1,5 +1,5 @@
 /* v14 update: Sep 11, 2026 — Unity agent stack + new models/tools */
-(()=>{
+const release14Ready = (()=>{
   const baseT14=t, baseTx14=tx;
   const VERSION={ru:"v14 · 11 сентября 2026.",en:"v14 · September 11, 2026.",zh:"v14 · 2026年9月11日。"};
   const TERMS={
@@ -9,16 +9,6 @@
   t=function(key){if(key==="version")return VERSION[LANG]||VERSION.ru;if(key==="title")return"AI Ecosystem Catalog v14";return baseT14(key)};
   tx=function(value){const raw=String(value??"");return TERMS[LANG]?.[raw]??baseTx14(value)};
 
-  function waitForBase(){
-    return new Promise(resolve=>{
-      const started=Date.now();
-      const tick=()=>{
-        const ready=DATA?.taxonomy&&Array.isArray(DATA.models)&&DATA.models.length>0;
-        const v13Done=DATA.models.some(x=>/Astra/i.test(x.name))||Date.now()-started>3500;
-        if(ready&&v13Done)resolve(); else setTimeout(tick,40);
-      };tick();
-    });
-  }
   let P=null;
   async function loadV14(){if(!P)P=json("data/v14-extra.json");return P}
 
@@ -58,7 +48,9 @@
     el.innerHTML=`<h2>${esc(title)}</h2><p class="muted">${esc(note)}</p><div class="releaseList">${(data.highlights||[]).map(h=>`<a class="releaseLink" href="${esc(h.source)}" target="_blank" rel="noopener"><span class="releaseDate">${esc(h.date)}</span><b>${esc(h.name)}</b></a>`).join("")}</div>`;
   }
   async function applyV14(){
-    await waitForBase();const data=await loadV14();applyTranslations(data);
+    await release13Ready;
+    if (!DATA.taxonomy) return;
+   const data=await loadV14();applyTranslations(data);
     const names=new Set([...DATA.models,...DATA.tools].map(x=>x.name));
     for(const m of data.newModels||[]){if(!names.has(m.name)){DATA.models.push(m);names.add(m.name)}}
     for(const x of data.newTools||[]){if(!names.has(x.name)){DATA.tools.push(x);names.add(x.name)}else{const cur=[...DATA.models,...DATA.tools].find(z=>z.name===x.name);if(cur)Object.assign(cur,x)}}
@@ -69,6 +61,6 @@
     renderV14Highlights(data);initNavigator();initFilters();renderSummary();renderAll();
   }
   const baseSetLanguage14=setLanguage;
-  setLanguage=async function(code,opts={}){await baseSetLanguage14(code,opts);const data=await loadV14();renderV14Highlights(data);document.title="AI Ecosystem Catalog v14";const v=document.getElementById("versionText");if(v)v.textContent=VERSION[LANG]||VERSION.ru;renderAll()};
-  applyV14().catch(err=>console.error("v14 update failed",err));
+  setLanguage=async function(code,opts={}){await baseSetLanguage14(code,opts);const data=await loadV14().catch(()=>null); if(!data)return;renderV14Highlights(data);document.title="AI Ecosystem Catalog v14";const v=document.getElementById("versionText");if(v)v.textContent=VERSION[LANG]||VERSION.ru;renderAll()};
+  return applyV14().catch(err=>console.error("v14 update failed",err));
 })();

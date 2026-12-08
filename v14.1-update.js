@@ -1,5 +1,5 @@
 /* v14.1 update: Sep 11, 2026 — Uncensored / Reduced safeguards section */
-(()=>{
+const release141Ready = (()=>{
   const baseT141=t, baseTx141=tx, baseQuickLabel141=quickLabel;
   const VERSION={ru:"v14.1 · 11 сентября 2026.",en:"v14.1 · September 11, 2026.",zh:"v14.1 · 2026年9月11日。"};
   const TERMS={
@@ -46,16 +46,6 @@
   let cls="all";
   let size="all";
 
-  function waitForV14(){
-    return new Promise(resolve=>{
-      const started=Date.now();
-      const tick=()=>{
-        const ready=DATA?.taxonomy&&Array.isArray(DATA.models)&&DATA.models.length>0;
-        const v14Done=DATA?.tools?.some(x=>x.name==="Official Unity Agent Plugin")||Date.now()-started>5000;
-        if(ready&&v14Done)resolve(); else setTimeout(tick,50);
-      };tick();
-    });
-  }
   function addNavigatorFilter(){
     if(!DATA.taxonomy?.quickFilters?.some(x=>x.id==="reduced-safeguards")){
       DATA.taxonomy.quickFilters.push({
@@ -142,7 +132,9 @@
     chips();wireCopy();
   }
   async function apply141(){
-    await waitForV14();
+    await release14Ready;
+    if (!DATA.taxonomy) return;
+
     const data=await json("data/v14.1-uncensored.json");MODELS=data.models||[];
     const names=new Set(DATA.models.map(x=>x.name));for(const m of MODELS){if(!names.has(m.name)){DATA.models.push(m);names.add(m.name)}}
     addNavigatorFilter();ensureTab();
@@ -151,5 +143,5 @@
   }
   const baseSetLanguage141=setLanguage;
   setLanguage=async function(code,opts={}){await baseSetLanguage141(code,opts);document.title="AI Ecosystem Catalog v14.1";const v=document.getElementById("versionText");if(v)v.textContent=VERSION[LANG]||VERSION.ru;renderUncensored()};
-  apply141().catch(err=>console.error("v14.1 update failed",err));
+  return apply141().catch(err=>console.error("v14.1 update failed",err));
 })();

@@ -1,0 +1,840 @@
+{
+  "version": "v15",
+  "checked": "2026-12-08",
+  "models": [
+    {
+      "name": "GPT-6.2 Astra",
+      "kind": "Модель",
+      "org": "OpenAI",
+      "release": "2026-11-17",
+      "updated": "2026-11-17",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "apiModel": "gpt-6.2-astra",
+      "run": "OpenAI API",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Флагман для сложного программирования, анализа и многошаговой работы. Принимает текст и изображения, отвечает текстом.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · gpt-6.2-astra",
+      "i18n": {
+        "ru": {
+          "desc": "Флагман для сложного программирования, анализа и многошаговой работы. Принимает текст и изображения, отвечает текстом.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · gpt-6.2-astra"
+        },
+        "en": {
+          "desc": "Flagship for demanding coding, analysis and multi-step work. It accepts text and images and returns text.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · gpt-6.2-astra"
+        },
+        "zh": {
+          "desc": "面向复杂编程、分析和多步骤工作的旗舰模型。接收文本和图像，输出文本。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · gpt-6.2-astra"
+        }
+      }
+    },
+    {
+      "name": "GPT-6.2 Sol",
+      "kind": "Модель",
+      "org": "OpenAI",
+      "release": "2026-11-17",
+      "updated": "2026-11-17",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "apiModel": "gpt-6.2-sol",
+      "run": "OpenAI API",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Более быстрый и доступный вариант семейства 6.2 для повседневных многошаговых задач. Принимает текст и изображения.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · gpt-6.2-sol",
+      "i18n": {
+        "ru": {
+          "desc": "Более быстрый и доступный вариант семейства 6.2 для повседневных многошаговых задач. Принимает текст и изображения.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · gpt-6.2-sol"
+        },
+        "en": {
+          "desc": "Faster, lower-cost model in the 6.2 family for everyday multi-step tasks. Takes text and images.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · gpt-6.2-sol"
+        },
+        "zh": {
+          "desc": "6.2 系列中更快、成本更低的型号，适合日常多步骤任务，支持文本和图像输入。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · gpt-6.2-sol"
+        }
+      }
+    },
+    {
+      "name": "Claude Fable 5.2",
+      "kind": "Модель",
+      "org": "Anthropic",
+      "release": "2026-11-09",
+      "updated": "2026-11-09",
+      "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "apiModel": "claude-fable-5-2",
+      "run": "Claude API",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Общедоступная версия нового поколения Fable. Anthropic сообщает об улучшениях в программировании, рассуждении и понимании изображений относительно 5.1.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · claude-fable-5-2",
+      "i18n": {
+        "ru": {
+          "desc": "Общедоступная версия нового поколения Fable. Anthropic сообщает об улучшениях в программировании, рассуждении и понимании изображений относительно 5.1.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · claude-fable-5-2"
+        },
+        "en": {
+          "desc": "Public release in the Fable family. Anthropic reports improvements over 5.1 in coding, reasoning and visual understanding.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · claude-fable-5-2"
+        },
+        "zh": {
+          "desc": "Fable 系列的新一代公开版本。Anthropic 表示其编程、推理和视觉理解能力较 5.1 有所提升。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · claude-fable-5-2"
+        }
+      }
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "kind": "Модель",
+      "org": "Google DeepMind",
+      "release": "2026-11-18",
+      "updated": "2026-11-18",
+      "source": "https://aistudio.google.com/docs/models/gemini-4-neon",
+      "apiModel": "gemini-4-neon",
+      "run": "Gemini API",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Быстрая модель семейства Gemini 4 для сложной разработки и работы с документами. Поддерживает четыре уровня рассуждения.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · gemini-4-neon",
+      "i18n": {
+        "ru": {
+          "desc": "Быстрая модель семейства Gemini 4 для сложной разработки и работы с документами. Поддерживает четыре уровня рассуждения.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · gemini-4-neon"
+        },
+        "en": {
+          "desc": "Fast Gemini 4 model for complex software and document work. Supports four thinking levels.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · gemini-4-neon"
+        },
+        "zh": {
+          "desc": "面向复杂软件开发和文档工作的快速 Gemini 4 模型，支持四种思考级别。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · gemini-4-neon"
+        }
+      }
+    },
+    {
+      "name": "Gemini 4 Hydrogen",
+      "kind": "Модель",
+      "org": "Google DeepMind",
+      "release": "2026-11-12",
+      "updated": "2026-11-12",
+      "source": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
+      "apiModel": "gemini-4-hydrogen",
+      "run": "Gemini API",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Модель для быстрых многошаговых процессов и задач с вызовом инструментов.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · gemini-4-hydrogen",
+      "i18n": {
+        "ru": {
+          "desc": "Модель для быстрых многошаговых процессов и задач с вызовом инструментов.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · gemini-4-hydrogen"
+        },
+        "en": {
+          "desc": "Model for rapid multi-step workflows and tool calling.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · gemini-4-hydrogen"
+        },
+        "zh": {
+          "desc": "面向快速多步骤工作流和工具调用的模型。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · gemini-4-hydrogen"
+        }
+      }
+    },
+    {
+      "name": "Gemini 4 Carbon",
+      "kind": "Модель",
+      "org": "Google DeepMind",
+      "release": "2026-11-10",
+      "updated": "2026-11-10",
+      "source": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+      "apiModel": "gemini-4-carbon",
+      "run": "Gemini API",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Модель для сложных задач с длительным рассуждением. Google рекомендует её как замену Gemini 4 Argon.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · gemini-4-carbon",
+      "i18n": {
+        "ru": {
+          "desc": "Модель для сложных задач с длительным рассуждением. Google рекомендует её как замену Gemini 4 Argon.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · gemini-4-carbon"
+        },
+        "en": {
+          "desc": "Model for difficult, long-horizon reasoning tasks. Google recommends it as the replacement for Gemini 4 Argon.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · gemini-4-carbon"
+        },
+        "zh": {
+          "desc": "面向复杂长程推理任务的模型。Google 推荐用它替换 Gemini 4 Argon。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · gemini-4-carbon"
+        }
+      }
+    },
+    {
+      "name": "Gemini 4 Live",
+      "kind": "Модель",
+      "org": "Google DeepMind",
+      "release": "2026-12-02",
+      "updated": "2026-12-02",
+      "source": "https://aistudio.google.com/docs/models/gemini-4-live",
+      "apiModel": "gemini-4-live",
+      "run": "Gemini Live API",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Озвучка",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Диалог в реальном времени. Один API позволяет выбирать между быстрым голосовым ответом и более глубоким рассуждением с инструментами.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · gemini-4-live",
+      "i18n": {
+        "ru": {
+          "desc": "Диалог в реальном времени. Один API позволяет выбирать между быстрым голосовым ответом и более глубоким рассуждением с инструментами.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · gemini-4-live"
+        },
+        "en": {
+          "desc": "Real-time dialogue model. One API supports quick spoken replies or deeper reasoning with tools.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · gemini-4-live"
+        },
+        "zh": {
+          "desc": "实时对话模型。同一 API 支持快速语音回复，也可使用工具进行更深入的推理。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · gemini-4-live"
+        }
+      }
+    },
+    {
+      "name": "Gemini 4 Live Translate",
+      "kind": "Модель",
+      "org": "Google DeepMind",
+      "release": "2026-12-02",
+      "updated": "2026-12-02",
+      "source": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
+      "apiModel": "gemini-4-live-translate",
+      "run": "Gemini Live API",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Озвучка",
+        "Распознавание речи",
+        "Перевод"
+      ],
+      "desc": "Речевой перевод в реальном времени. Google указывает поддержку более 70 языков.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · gemini-4-live-translate",
+      "i18n": {
+        "ru": {
+          "desc": "Речевой перевод в реальном времени. Google указывает поддержку более 70 языков.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · gemini-4-live-translate"
+        },
+        "en": {
+          "desc": "Real-time speech-to-speech translation. Google lists support for more than 70 languages.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · gemini-4-live-translate"
+        },
+        "zh": {
+          "desc": "实时语音到语音翻译。Google 标注支持 70 多种语言。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · gemini-4-live-translate"
+        }
+      }
+    },
+    {
+      "name": "Gemini Omni 1.2 Flash",
+      "kind": "Модель",
+      "org": "Google DeepMind",
+      "release": "2026-11-05",
+      "updated": "2026-11-05",
+      "source": "https://aistudio.google.com/docs/models/gemini-omni-flash",
+      "apiModel": "gemini-omni-1.2-flash",
+      "run": "Gemini API",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Видео",
+        "Мультимодальные",
+        "Картинки"
+      ],
+      "desc": "Генерация и редактирование видео. С 3 декабря запросы к Omni 1.1 Flash перенаправляются на эту версию.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · gemini-omni-1.2-flash",
+      "i18n": {
+        "ru": {
+          "desc": "Генерация и редактирование видео. С 3 декабря запросы к Omni 1.1 Flash перенаправляются на эту версию.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · gemini-omni-1.2-flash"
+        },
+        "en": {
+          "desc": "Video generation and editing. Requests to Omni 1.1 Flash have been routed to this version since December 3.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · gemini-omni-1.2-flash"
+        },
+        "zh": {
+          "desc": "用于视频生成和编辑。自 12 月 3 日起，Omni 1.1 Flash 的请求转发至此版本。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · gemini-omni-1.2-flash"
+        }
+      }
+    },
+    {
+      "name": "Qwen4-Max",
+      "kind": "Модель",
+      "org": "Qwen / Alibaba Cloud",
+      "release": "2026-11-16",
+      "updated": "2026-11-16",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/token-plan-product-updates",
+      "apiModel": "qwen4-max",
+      "run": "Alibaba Cloud Model Studio",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Облачная модель Qwen 4 Max. В Model Studio этот идентификатор заменил Qwen4-Max-Preview.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · qwen4-max",
+      "i18n": {
+        "ru": {
+          "desc": "Облачная модель Qwen 4 Max. В Model Studio этот идентификатор заменил Qwen4-Max-Preview.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · qwen4-max"
+        },
+        "en": {
+          "desc": "Qwen 4 Max cloud model. This ID replaces Qwen4-Max-Preview in Model Studio.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · qwen4-max"
+        },
+        "zh": {
+          "desc": "Qwen 4 Max 云端模型。在 Model Studio 中，此模型 ID 取代 Qwen4-Max-Preview。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · qwen4-max"
+        }
+      }
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "kind": "Модель",
+      "org": "Qwen / Alibaba",
+      "release": "2026-12-04",
+      "updated": "2026-12-04",
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "apiModel": "",
+      "run": "Transformers / llama.cpp / MLX / vLLM / SGLang",
+      "locality": "Локально",
+      "status": "Открытые веса",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Модель с открытыми весами под Apache 2.0. Принимает текст, изображения и видео, контекст до 1 млн токенов. Название отражает около 35 млрд основных параметров, всего с таблицами эмбеддингов — около 56 млрд.",
+      "requirements": "Память зависит от сборки, квантования и длины контекста. Не считайте 3,8 млрд активных параметров размером весов.",
+      "note": "",
+      "i18n": {
+        "ru": {
+          "desc": "Модель с открытыми весами под Apache 2.0. Принимает текст, изображения и видео, контекст до 1 млн токенов. Название отражает около 35 млрд основных параметров, всего с таблицами эмбеддингов — около 56 млрд.",
+          "requirements": "Память зависит от сборки, квантования и длины контекста. Не считайте 3,8 млрд активных параметров размером весов.",
+          "note": ""
+        },
+        "en": {
+          "desc": "Apache 2.0 open-weight model with text, image and video inputs and up to 1M context. The name reflects about 35B main parameters, with about 56B total including embedding tables.",
+          "requirements": "Memory depends on the build, quantization and context length. The 3.8B active parameter count is not the weights’ size.",
+          "note": ""
+        },
+        "zh": {
+          "desc": "Apache 2.0 开放权重模型，支持文本、图像和视频，原生上下文达 100 万 token。名称中的 35B 指主要参数，含嵌入表总计约 56B。",
+          "requirements": "内存需求取决于构建版本、量化和上下文长度。38 亿激活参数不代表权重大小。",
+          "note": ""
+        }
+      }
+    },
+    {
+      "name": "MiniMax M4",
+      "kind": "Модель",
+      "org": "MiniMax",
+      "release": "2026-12",
+      "updated": "2026-12",
+      "source": "https://platform.minimax.io/docs/guides/models-intro",
+      "apiModel": "MiniMax-M4",
+      "run": "MiniMax API",
+      "locality": "Гибрид",
+      "status": "Открытые веса",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Мультимодальный флагман с открытыми весами, 2,74 трлн параметров и контекстом до 1 млн токенов. MiniMax выделяет работу над длинными задачами по программированию.",
+      "requirements": "Доступен через API. Самостоятельный запуск полного чекпойнта — серверный сценарий.",
+      "note": "ID API · MiniMax-M4",
+      "i18n": {
+        "ru": {
+          "desc": "Мультимодальный флагман с открытыми весами, 2,74 трлн параметров и контекстом до 1 млн токенов. MiniMax выделяет работу над длинными задачами по программированию.",
+          "requirements": "Доступен через API. Самостоятельный запуск полного чекпойнта — серверный сценарий.",
+          "note": "API model ID · MiniMax-M4"
+        },
+        "en": {
+          "desc": "Open-weight multimodal flagship with 2.74T parameters and up to 1M context. MiniMax highlights long-horizon coding.",
+          "requirements": "Available through the API. Self-hosting the full checkpoint is a server-scale workload.",
+          "note": "API model ID · MiniMax-M4"
+        },
+        "zh": {
+          "desc": "开放权重的多模态旗舰模型，拥有 2.74 万亿参数和最长 100 万 token 的上下文，重点面向长程编程任务。",
+          "requirements": "可通过 API 使用。完整权重的自部署属于服务器级场景。",
+          "note": "API 模型 ID · MiniMax-M4"
+        }
+      }
+    },
+    {
+      "name": "GLM-5.4",
+      "kind": "Модель",
+      "org": "Z.ai",
+      "release": "2026-11-23",
+      "updated": "2026-11-23",
+      "source": "https://docs.z.ai/guides/llm/glm-5.4",
+      "apiModel": "glm-5.4",
+      "run": "Z.ai API / GLM Coding Plan",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Флагман Z.ai для программирования и анализа изображений. Документация указывает контекст до 1 млн токенов.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "ID API · glm-5.4",
+      "i18n": {
+        "ru": {
+          "desc": "Флагман Z.ai для программирования и анализа изображений. Документация указывает контекст до 1 млн токенов.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": "API model ID · glm-5.4"
+        },
+        "en": {
+          "desc": "Z.ai flagship for coding and image understanding. Documentation lists up to 1M context.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": "API model ID · glm-5.4"
+        },
+        "zh": {
+          "desc": "Z.ai 面向编程和图像理解的旗舰模型。文档标注上下文最多 100 万 token。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": "API 模型 ID · glm-5.4"
+        }
+      }
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "kind": "Модель",
+      "org": "Moonshot AI",
+      "release": "2026-10",
+      "updated": "2026-10",
+      "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "apiModel": "",
+      "run": "Transformers / vLLM / SGLang",
+      "locality": "Гибрид",
+      "status": "Открытые веса",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Мультимодальная модель с открытыми весами на базе Kimi K3. Подходит для кода, анализа документов и изображений. Контекст до 1 млн токенов.",
+      "requirements": "Полная модель класса 3 трлн параметров. Для самостоятельного запуска нужна серверная инфраструктура. Действует отдельная лицензия Kimi K3.1 Pro.",
+      "note": "",
+      "i18n": {
+        "ru": {
+          "desc": "Мультимодальная модель с открытыми весами на базе Kimi K3. Подходит для кода, анализа документов и изображений. Контекст до 1 млн токенов.",
+          "requirements": "Полная модель класса 3 трлн параметров. Для самостоятельного запуска нужна серверная инфраструктура. Действует отдельная лицензия Kimi K3.1 Pro.",
+          "note": ""
+        },
+        "en": {
+          "desc": "Open-weight multimodal model built from Kimi K3, for coding and analysis of documents and images. Up to 1M context.",
+          "requirements": "The full 3T-class model is server-scale. The dedicated Kimi K3.1 Pro license applies.",
+          "note": ""
+        },
+        "zh": {
+          "desc": "基于 Kimi K3 的开放权重多模态模型，适合编程、文档和图像分析。上下文最多 100 万 token。",
+          "requirements": "完整模型属于 3 万亿参数级别，需要服务器级部署。适用 Kimi K3.1 Pro 专用许可证。",
+          "note": ""
+        }
+      }
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1017",
+      "kind": "Модель",
+      "org": "DeepSeek",
+      "release": "2026-10",
+      "updated": "2026-10",
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "apiModel": "",
+      "run": "Transformers / vLLM / SGLang",
+      "locality": "Локально",
+      "status": "Открытые веса",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Мультимодальные",
+        "Агенты"
+      ],
+      "desc": "Обновлённый официальный мультимодальный чекпойнт V4.1 Flash. Код и веса опубликованы под MIT.",
+      "requirements": "Полный чекпойнт рассчитан на сервер. Уточняйте требования к памяти для выбранной сборки.",
+      "note": "",
+      "i18n": {
+        "ru": {
+          "desc": "Обновлённый официальный мультимодальный чекпойнт V4.1 Flash. Код и веса опубликованы под MIT.",
+          "requirements": "Полный чекпойнт рассчитан на сервер. Уточняйте требования к памяти для выбранной сборки.",
+          "note": ""
+        },
+        "en": {
+          "desc": "Updated official multimodal V4.1 Flash checkpoint. Code and weights are available under MIT.",
+          "requirements": "The full checkpoint is server-scale. Check memory requirements for the chosen build.",
+          "note": ""
+        },
+        "zh": {
+          "desc": "V4.1 Flash 官方多模态检查点的更新版本。代码和权重采用 MIT 许可证。",
+          "requirements": "完整检查点面向服务器部署。内存需求请以所选构建版本为准。",
+          "note": ""
+        }
+      }
+    },
+    {
+      "name": "Amazon Ergo-1.0",
+      "kind": "Модель",
+      "org": "Amazon",
+      "release": "2026-12-01",
+      "updated": "2026-12-01",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "apiModel": "amazon.ergo-1.0",
+      "run": "Amazon Bedrock",
+      "locality": "Гибрид",
+      "status": "Открытые веса",
+      "tags2": [
+        "Текст",
+        "Кодинг",
+        "Агенты"
+      ],
+      "desc": "Модель с открытыми весами для разработки и длительной профессиональной работы. Всего 1,1 трлн параметров, активны 55 млрд на токен.",
+      "requirements": "Есть облачный доступ через Bedrock. Самостоятельный запуск полного чекпойнта — серверный сценарий.",
+      "note": "ID API · amazon.ergo-1.0",
+      "i18n": {
+        "ru": {
+          "desc": "Модель с открытыми весами для разработки и длительной профессиональной работы. Всего 1,1 трлн параметров, активны 55 млрд на токен.",
+          "requirements": "Есть облачный доступ через Bedrock. Самостоятельный запуск полного чекпойнта — серверный сценарий.",
+          "note": "API model ID · amazon.ergo-1.0"
+        },
+        "en": {
+          "desc": "Open-weight model for coding and long-running professional work. It has 1.1T total and 55B active parameters per token.",
+          "requirements": "Cloud access is available through Bedrock. The full checkpoint is server-scale when self-hosted.",
+          "note": "API model ID · amazon.ergo-1.0"
+        },
+        "zh": {
+          "desc": "面向编程和长程专业任务的开放权重模型。总参数 1.1 万亿，每个 token 激活 550 亿。",
+          "requirements": "可通过 Bedrock 云端使用。完整检查点的自部署属于服务器级场景。",
+          "note": "API 模型 ID · amazon.ergo-1.0"
+        }
+      }
+    },
+    {
+      "name": "FLUX 3 Image 1",
+      "kind": "Модель",
+      "org": "Black Forest Labs",
+      "release": "2026-10-01",
+      "updated": "2026-10-01",
+      "source": "https://bfl.ai/pricing",
+      "apiModel": "",
+      "run": "Black Forest Labs API",
+      "locality": "Облако",
+      "status": "Актуальный",
+      "tags2": [
+        "Картинки",
+        "Редактирование"
+      ],
+      "desc": "Облачная модель для генерации изображений по тексту и редактирования по исходному изображению. В API заявлено разрешение до 4K.",
+      "requirements": "Облачный API. Локальный GPU не нужен.",
+      "note": "",
+      "i18n": {
+        "ru": {
+          "desc": "Облачная модель для генерации изображений по тексту и редактирования по исходному изображению. В API заявлено разрешение до 4K.",
+          "requirements": "Облачный API. Локальный GPU не нужен.",
+          "note": ""
+        },
+        "en": {
+          "desc": "Cloud model for text-to-image generation and image-to-image editing. The API lists output resolutions up to 4K.",
+          "requirements": "Cloud API. No local GPU needed.",
+          "note": ""
+        },
+        "zh": {
+          "desc": "用于文生图和图生图编辑的云端模型。API 标注最高支持 4K 输出。",
+          "requirements": "云端 API，无需本地 GPU。",
+          "note": ""
+        }
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "GPT-6 Astra",
+      "patch": {
+        "status": "Предыдущее поколение"
+      },
+      "i18n": {
+        "ru": {
+          "requirements": "Облачная модель первого поколения Astra. Для новых интеграций проверьте доступность GPT-6.2 Astra.",
+          "note": "OpenAI выпустила GPT-6.2 Astra 17 ноября 2026 года."
+        },
+        "en": {
+          "requirements": "First-generation Astra cloud model. For new integrations, check GPT-6.2 Astra availability.",
+          "note": "OpenAI released GPT-6.2 Astra on November 17, 2026."
+        },
+        "zh": {
+          "requirements": "第一代 Astra 云端模型。新集成请确认 GPT-6.2 Astra 的可用性。",
+          "note": "OpenAI 于 2026 年 11 月 17 日发布 GPT-6.2 Astra。"
+        }
+      }
+    },
+    {
+      "name": "GPT-5.6 Sol",
+      "patch": {
+        "status": "Предыдущее поколение"
+      },
+      "i18n": {
+        "ru": {
+          "note": "OpenAI планирует убрать 5.6 Sol из ChatGPT Chat, Work и Codex 23 декабря. Это объявление о продуктах, а не об отключении публичного API."
+        },
+        "en": {
+          "note": "OpenAI is targeting December 23 for removing 5.6 Sol from ChatGPT Chat, Work and Codex. The notice concerns these products, not a public API shutdown."
+        },
+        "zh": {
+          "note": "OpenAI 计划于 12 月 23 日在 ChatGPT Chat、Work 和 Codex 中移除 5.6 Sol。该公告涉及这些产品，并非关闭公共 API。"
+        }
+      }
+    },
+    {
+      "name": "Claude Fable 5.1",
+      "patch": {
+        "status": "Предыдущее поколение"
+      },
+      "i18n": {
+        "ru": {
+          "note": "Anthropic выпустила Claude Fable 5.2 9 ноября. В этой карточке сохранена версия 5.1 для справки."
+        },
+        "en": {
+          "note": "Anthropic released Claude Fable 5.2 on November 9. Version 5.1 is retained here for reference."
+        },
+        "zh": {
+          "note": "Anthropic 于 11 月 9 日发布 Claude Fable 5.2。此处保留 5.1 作为参考。"
+        }
+      }
+    },
+    {
+      "name": "Gemini Omni 1.1 Flash",
+      "patch": {
+        "status": "Перенаправляется",
+        "source": "https://aistudio.google.com/docs/changelog",
+        "install": ""
+      },
+      "i18n": {
+        "ru": {
+          "requirements": "Для новых интеграций используйте gemini-omni-1.2-flash.",
+          "note": "С 3 декабря 2026 года запросы к 1.1 автоматически направляются на 1.2 по тарифам 1.2."
+        },
+        "en": {
+          "requirements": "For new integrations, use gemini-omni-1.2-flash.",
+          "note": "Since December 3, 2026, requests to 1.1 route to 1.2 at 1.2 rates."
+        },
+        "zh": {
+          "requirements": "新集成请使用 gemini-omni-1.2-flash。",
+          "note": "自 2026 年 12 月 3 日起，1.1 请求自动转发至 1.2，并按 1.2 费率计费。"
+        }
+      }
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash",
+      "patch": {
+        "status": "Предыдущее поколение"
+      },
+      "i18n": {
+        "ru": {
+          "note": "Для обновлённых весов см. официальный чекпойнт DeepSeek-V4.1-Flash-1017."
+        },
+        "en": {
+          "note": "See the official DeepSeek-V4.1-Flash-1017 checkpoint for updated weights."
+        },
+        "zh": {
+          "note": "更新权重请参阅官方 DeepSeek-V4.1-Flash-1017 检查点。"
+        }
+      }
+    },
+    {
+      "name": "Unity CLI + MCP Server",
+      "patch": {
+        "status": "Актуальный",
+        "updated": "2026-12-03",
+        "source": "https://docs.unity.com/en-us/unity-cli/release-notes/2026",
+        "run": "Unity CLI 1.3.0 / MCP",
+        "install": ""
+      },
+      "i18n": {
+        "ru": {
+          "desc": "Официальный Unity CLI для работы с Editor из терминала и подключения агентных клиентов через MCP.",
+          "note": "Стабильная версия 1.0.0 вышла 12 ноября, а 1.3.0 — 3 декабря 2026 года."
+        },
+        "en": {
+          "desc": "Official Unity CLI for working with the Editor from a terminal and connecting agent clients through MCP.",
+          "note": "Stable 1.0.0 shipped November 12, followed by 1.3.0 on December 3, 2026."
+        },
+        "zh": {
+          "desc": "Unity 官方命令行工具，可从终端操作 Editor，并通过 MCP 连接智能体客户端。",
+          "note": "稳定版 1.0.0 于 11 月 12 日发布，1.3.0 于 2026 年 12 月 3 日发布。"
+        }
+      }
+    },
+    {
+      "name": "Unity In-Editor AI Assistant",
+      "patch": {
+        "status": "Предрелиз",
+        "source": "https://docs.unity.com/en-us/engine/6000.6/manual/packages-list/packages-all/pack-safe/com-unity-ai-assistant",
+        "run": "Unity Editor / com.unity.ai.assistant",
+        "install": ""
+      },
+      "i18n": {
+        "ru": {
+          "requirements": "Для Unity Editor 6000.6 документация указывает совместимый пакет com.unity.ai.assistant 2.22.0-pre.1.",
+          "note": "2.22.0-pre.1 — предрелиз пакета. Unity 7 отдельно анонсирован на начало 2027 года."
+        },
+        "en": {
+          "requirements": "For Unity Editor 6000.6, the docs list compatible package com.unity.ai.assistant 2.22.0-pre.1.",
+          "note": "2.22.0-pre.1 is a prerelease package. Unity 7 is separately announced for early 2027."
+        },
+        "zh": {
+          "requirements": "Unity Editor 6000.6 的文档列出了兼容的 com.unity.ai.assistant 2.22.0-pre.1 包。",
+          "note": "2.22.0-pre.1 为预发布包。Unity 7 另行宣布将于 2027 年初推出。"
+        }
+      }
+    }
+  ],
+  "highlights": [
+    "Qwen4-35B-A3B",
+    "MiniMax M4",
+    "Gemini 4 Live",
+    "Amazon Ergo-1.0",
+    "GPT-6.2 Astra",
+    "Claude Fable 5.2",
+    "GLM-5.4",
+    "Gemini Omni 1.2 Flash",
+    "Unity CLI + MCP Server",
+    "Unity In-Editor AI Assistant"
+  ],
+  "labels": {
+    "ru": {
+      "version": "v15 · 8 декабря 2026",
+      "title": "Релизы и обновления",
+      "intro": "Обновление на 8 декабря. Нажмите на название, чтобы найти карточку в каталоге.",
+      "source": "Источник"
+    },
+    "en": {
+      "version": "v15 · December 8, 2026",
+      "title": "Releases and updates",
+      "intro": "Updated December 8. Select a name to find the card in the catalog.",
+      "source": "Source"
+    },
+    "zh": {
+      "version": "v15 · 2026年12月8日",
+      "title": "新发布与更新",
+      "intro": "更新至 12 月 8 日。点击名称可在目录中查找卡片。",
+      "source": "来源"
+    }
+  },
+  "terms": {
+    "ru": {
+      "Перенаправляется": "Перенаправляется",
+      "Предрелиз": "Предрелиз",
+      "Перевод": "Перевод",
+      "Редактирование": "Редактирование"
+    },
+    "en": {
+      "Перенаправляется": "Routed to successor",
+      "Предрелиз": "Prerelease",
+      "Перевод": "Translation",
+      "Редактирование": "Editing"
+    },
+    "zh": {
+      "Перенаправляется": "已转发至新版",
+      "Предрелиз": "预发布",
+      "Перевод": "翻译",
+      "Редактирование": "编辑"
+    }
+  }
+}
